@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-brand-primary: #8C5E3C;
+  --color-brand-secondary: #3E271E;
+  --color-brand-bg: #FAF7F5;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-accent: #C39F7D;
+  --color-brand-text-primary: #2B2623;
+  --color-brand-text-secondary: #70645E;
+  --color-brand-success: #15803D;
+  --color-brand-border: #EADBCE;
+  
+  --radius-xl2: 20px;
+}
+
+/* Custom background global style */
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-accent);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-primary);
+}
+

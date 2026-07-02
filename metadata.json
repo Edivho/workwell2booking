@@ -1,0 +1,6 @@
+{
+  "name": "Work Well",
+  "description": "Platform pemesanan Open Office Space premium bermitra dengan berbagai coffee shop dan lounge di Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
